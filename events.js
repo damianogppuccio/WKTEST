@@ -92,6 +92,7 @@ var QA = [
    ═══════════════════════════════════════ */
 
 var TALKS = [
+  { data:"10/12/2026", ora_inizio:"11:15", ora_fine:"12:15", titolo:"Genya Risponde: scopri Genya Expert AI e la Riconciliazione Bancaria", link:"https://teams.microsoft.com/meet/2867562548242790?p=r9fIW8wRYc2CShPWsA" },
   { data:"18/12/2026", ora_inizio:"11:00", ora_fine:"12:00", titolo:"Presenza sul web e comunicazione del commercialista 3.0", link:"https://academy.wolterskluwer.it/learn/courses/899/18122026-presenza-sul-web-e-comunicazione-del-commercialista-30" },
 ];
 
