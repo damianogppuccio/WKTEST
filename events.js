@@ -46,7 +46,7 @@
 
 var VACANZE = [
   { tipo:"estate", inizio:"01/08/2026", fine:"31/08/2026" },
-  { tipo:"natale", inizio:"23/12/2026", fine:"06/01/2027" },
+  { tipo:"natale", inizio:"16/12/2026", fine:"10/01/2027" },
   { tipo:"pasqua", inizio:"02/04/2027", fine:"06/04/2027" },
 ];
 
